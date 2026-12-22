@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -20,7 +19,9 @@
 }
 
 * { box-sizing:border-box; }
+
 html { scroll-behavior:smooth; }
+
 body {
   margin:0;
   font-family:Arial,Helvetica,sans-serif;
@@ -28,8 +29,18 @@ body {
   background:var(--paper);
   line-height:1.65;
 }
-a { color:inherit; text-decoration:none; }
-.wrap { width:min(1120px,92%); margin:auto; }
+
+a {
+  color:inherit;
+  text-decoration:none;
+}
+
+.wrap {
+  width:min(1120px,92%);
+  margin:auto;
+}
+
+/* NAVIGATION */
 
 .nav {
   position:sticky;
@@ -38,28 +49,42 @@ a { color:inherit; text-decoration:none; }
   background:rgba(11,23,48,.97);
   color:white;
 }
+
 .navin {
   min-height:70px;
   display:flex;
   align-items:center;
   justify-content:space-between;
 }
-.brand { font-weight:800; letter-spacing:2px; }
-.brand span { color:var(--cyan); }
-.links { display:flex; gap:25px; font-size:14px; }
+
+.brand {
+  font-weight:800;
+  letter-spacing:2px;
+}
+
+.links {
+  display:flex;
+  gap:25px;
+  font-size:14px;
+}
+
+/* HERO SECTION */
 
 .hero {
-  background:radial-gradient(circle at 85% 20%,#1e4775 0,transparent 34%),
-  linear-gradient(120deg,var(--navy),#10294d);
+  background:
+    radial-gradient(circle at 85% 20%,#1e4775 0,transparent 34%),
+    linear-gradient(120deg,var(--navy),#10294d);
   color:white;
-  padding:85px 0;
+  padding:75px 0 65px;
 }
+
 .hero-grid {
   display:grid;
   grid-template-columns:1.4fr .8fr;
   gap:55px;
   align-items:center;
 }
+
 .eyebrow {
   color:var(--cyan);
   font-size:13px;
@@ -67,17 +92,26 @@ a { color:inherit; text-decoration:none; }
   letter-spacing:2px;
   text-transform:uppercase;
 }
+
 .hero h1 {
   font-size:clamp(42px,6vw,72px);
   line-height:1.05;
   margin:15px 0;
 }
+
 .hero h2 {
   font-size:24px;
   color:#c6dcf6;
   margin:0 0 20px;
 }
-.hero p { color:#d1dced; max-width:680px; font-size:17px; }
+
+.hero p {
+  color:#d1dced;
+  max-width:680px;
+  font-size:17px;
+}
+
+/* BUTTONS */
 
 .actions,.contact-actions {
   display:flex;
@@ -85,6 +119,7 @@ a { color:inherit; text-decoration:none; }
   flex-wrap:wrap;
   margin-top:25px;
 }
+
 .btn {
   display:inline-flex;
   align-items:center;
@@ -94,98 +129,89 @@ a { color:inherit; text-decoration:none; }
   font-weight:750;
   font-size:14px;
 }
-.primary { background:var(--cyan); color:#06213b; }
-.outline { border:1px solid #7390b5; color:white; }
+
+.primary {
+  background:var(--cyan);
+  color:#06213b;
+}
+
+.outline {
+  border:1px solid #7390b5;
+  color:white;
+}
+
+/* RIGHT SIDE QUICK PROFILE CARD */
+
 .profile-card {
-  background: #ffffff;
-  color: #17243a;
-  padding: 25px;
-  border-radius: 20px;
-  width: 100%;
-  max-width: 350px;
-  justify-self: center;
-  box-shadow: 0 20px 55px rgba(0,0,0,.25);
+  background:#ffffff;
+  color:#17243a;
+  padding:25px;
+  border-radius:20px;
+  width:100%;
+  max-width:350px;
+  justify-self:center;
+  box-shadow:0 20px 55px rgba(0,0,0,.25);
 }
+
 .profile-card .portrait {
-  display: block;
-  width: 145px;
-  height: 155px;
-  object-fit: cover;
-  object-position: center 28%;
-  border-radius: 16px;
-  margin: 0 auto 18px;
-  border: 3px solid #e3eaf3;
-}
-.profile-card h3 {
-  text-align: center;
-  color: #0b1730;
-  font-size: 21px;
-  margin: 0 0 4px;
-}
-.profile-role {
-  text-align: center;
-  color: #617089;
-  font-size: 13px;
-  margin-bottom: 20px;
-}
-.quick-profile {
-  border-top: 1px solid #e3eaf3;
-  padding-top: 15px;
-}
-.quick-profile p {
-  margin: 10px 0;
-  font-size: 13px;
-  color: #34445c;
-  overflow-wrap: anywhere;
-}
-.quick-profile strong {
-  display: block;
-  color: #0b1730;
-  font-size: 12px;
-  margin-bottom: 2px;
-}
-.quick-profile a {
-  color: #087f91;
-  font-weight: 650;
-}
-@media(max-width:760px) {
-  .profile-card {
-    max-width: 340px;
-  }
-}
-
-}
-.experience small {
   display:block;
-  color:var(--muted);
-  font-weight:600;
+  width:145px;
+  height:155px;
+  object-fit:cover;
+  object-position:center 28%;
+  border-radius:16px;
+  margin:0 auto 18px;
+  border:3px solid #e3eaf3;
 }
 
-.section { padding:75px 0; }
-.white { background:white; }
-.section-head { margin-bottom:30px; }
-.kicker {
+.profile-card h3 {
+  text-align:center;
+  color:#0b1730;
+  font-size:21px;
+  margin:0 0 4px;
+}
+
+.profile-role {
+  text-align:center;
+  color:#617089;
   font-size:13px;
+  margin-bottom:20px;
+}
+
+.quick-profile {
+  border-top:1px solid #e3eaf3;
+  padding-top:15px;
+}
+
+.quick-profile p {
+  margin:10px 0;
+  font-size:13px;
+  color:#34445c;
+  overflow-wrap:anywhere;
+}
+
+.quick-profile strong {
+  display:block;
+  color:#0b1730;
+  font-size:12px;
+  margin-bottom:2px;
+}
+
+.quick-profile a {
   color:#087f91;
-  text-transform:uppercase;
-  font-weight:850;
-  letter-spacing:2px;
+  font-weight:650;
 }
-.section h2 {
-  font-size:36px;
-  line-height:1.2;
-  margin:8px 0 12px;
-  color:var(--navy);
-}
-.lead { color:var(--muted); max-width:780px; }
+
+/* EXPERIENCE SUMMARY */
 
 .stats {
   display:grid;
   grid-template-columns:repeat(4,1fr);
   gap:14px;
-  margin-top:-32px;
+  margin-top:-25px;
   position:relative;
 }
+
 .stat {
   background:white;
   border:1px solid var(--line);
@@ -193,27 +219,78 @@ a { color:inherit; text-decoration:none; }
   border-radius:14px;
   box-shadow:0 10px 30px rgba(12,31,58,.08);
 }
+
 .stat strong {
   font-size:27px;
   color:var(--navy);
   display:block;
 }
-.stat span { font-size:14px; color:var(--muted); }
+
+.stat span {
+  font-size:14px;
+  color:var(--muted);
+}
+
+/* GENERAL SECTIONS */
+
+.section {
+  padding:75px 0;
+}
+
+.white {
+  background:white;
+}
+
+.section-head {
+  margin-bottom:30px;
+}
+
+.kicker {
+  font-size:13px;
+  color:#087f91;
+  text-transform:uppercase;
+  font-weight:850;
+  letter-spacing:2px;
+}
+
+.section h2 {
+  font-size:36px;
+  line-height:1.2;
+  margin:8px 0 12px;
+  color:var(--navy);
+}
+
+.lead {
+  color:var(--muted);
+  max-width:780px;
+}
+
+/* ABOUT */
 
 .about-grid {
   display:grid;
   grid-template-columns:1.2fr .8fr;
   gap:34px;
 }
+
 .panel {
   background:white;
   border:1px solid var(--line);
   padding:25px;
   border-radius:16px;
 }
-.panel h3 { margin:0 0 12px; color:var(--navy); }
 
-.chips { display:flex; flex-wrap:wrap; gap:9px; }
+.panel h3 {
+  margin:0 0 12px;
+  color:var(--navy);
+}
+
+.chips {
+  display:flex;
+  flex-wrap:wrap;
+  gap:9px;
+}
+
 .chip {
   background:#edf4fb;
   color:#24476c;
@@ -224,7 +301,13 @@ a { color:inherit; text-decoration:none; }
   font-weight:650;
 }
 
-.timeline { display:grid; gap:16px; }
+/* EXPERIENCE TIMELINE */
+
+.timeline {
+  display:grid;
+  gap:16px;
+}
+
 .job {
   background:white;
   border:1px solid var(--line);
@@ -232,38 +315,78 @@ a { color:inherit; text-decoration:none; }
   border-radius:13px;
   padding:21px 24px;
 }
+
 .jobtop {
   display:flex;
   justify-content:space-between;
   gap:16px;
   flex-wrap:wrap;
 }
-.job h3 { margin:0; color:var(--navy); font-size:18px; }
-.company { font-weight:700; color:#315a83; }
-.date { font-size:14px; color:#087f91; font-weight:800; }
-.job p,.job ul { color:var(--muted); }
-.job ul { padding-left:20px; }
+
+.job h3 {
+  margin:0;
+  color:var(--navy);
+  font-size:18px;
+}
+
+.company {
+  font-weight:700;
+  color:#315a83;
+}
+
+.date {
+  font-size:14px;
+  color:#087f91;
+  font-weight:800;
+}
+
+.job p,.job ul {
+  color:var(--muted);
+}
+
+.job ul {
+  padding-left:20px;
+}
+
+/* SKILLS */
 
 .skillgrid {
   display:grid;
   grid-template-columns:repeat(3,1fr);
   gap:15px;
 }
+
 .skill {
   padding:20px;
   background:white;
   border:1px solid var(--line);
   border-radius:14px;
 }
-.skill h3 { margin:0 0 8px; color:var(--navy); }
-.skill p { margin:0; color:var(--muted); font-size:14px; }
+
+.skill h3 {
+  margin:0 0 8px;
+  color:var(--navy);
+}
+
+.skill p {
+  margin:0;
+  color:var(--muted);
+  font-size:14px;
+}
+
+/* EDUCATION */
 
 .edu {
   display:grid;
   grid-template-columns:1fr 1fr;
   gap:15px;
 }
-.edu .panel p { color:var(--muted); }
+
+.edu .panel p {
+  color:var(--muted);
+}
+
+/* CONTACT */
 
 .contact {
   background:linear-gradient(120deg,var(--navy),#163a62);
@@ -275,9 +398,23 @@ a { color:inherit; text-decoration:none; }
   align-items:center;
   gap:25px;
 }
-.contact h2 { color:white; margin:0 0 8px; }
-.contact p { color:#d0deef; margin:0; }
-.contact a:not(.btn) { color:var(--cyan); font-weight:750; }
+
+.contact h2 {
+  color:white;
+  margin:0 0 8px;
+}
+
+.contact p {
+  color:#d0deef;
+  margin:0;
+}
+
+.contact a:not(.btn) {
+  color:var(--cyan);
+  font-weight:750;
+}
+
+/* FOOTER */
 
 .footer {
   background:#081326;
@@ -285,6 +422,7 @@ a { color:inherit; text-decoration:none; }
   padding:25px 0;
   font-size:14px;
 }
+
 .footerin {
   display:flex;
   justify-content:space-between;
@@ -292,30 +430,107 @@ a { color:inherit; text-decoration:none; }
   flex-wrap:wrap;
 }
 
+/* TABLET AND MOBILE */
+
 @media(max-width:760px) {
-  .hero-grid,.about-grid { grid-template-columns:1fr; }
-  .portrait-wrap { grid-row:1; }
-  .portrait { width:210px; height:230px; }
-  .experience { left:-18px; }
-  .stats { grid-template-columns:repeat(2,1fr); margin-top:-18px; }
-  .skillgrid { grid-template-columns:1fr 1fr; }
-  .edu { grid-template-columns:1fr; }
-  .contact { display:block; }
+
+  .hero {
+    padding:50px 0 45px;
+  }
+
+  .hero-grid,
+  .about-grid {
+    grid-template-columns:1fr;
+  }
+
+  .profile-card {
+    max-width:340px;
+    grid-row:1;
+  }
+
+  .stats {
+    grid-template-columns:repeat(2,1fr);
+    margin-top:20px;
+  }
+
+  .skillgrid {
+    grid-template-columns:1fr 1fr;
+  }
+
+  .edu {
+    grid-template-columns:1fr;
+  }
+
+  .contact {
+    display:block;
+  }
+
+  .contact-actions {
+    margin-top:22px;
+  }
 }
+
 @media(max-width:480px) {
-  .links { gap:12px; font-size:12px; }
-  .links a:nth-child(2),.links a:nth-child(3) { display:none; }
-  .skillgrid { grid-template-columns:1fr; }
-  .section { padding:55px 0; }
+
+  .navin {
+    min-height:60px;
+  }
+
+  .links {
+    gap:12px;
+    font-size:12px;
+  }
+
+  .links a:nth-child(2),
+  .links a:nth-child(3) {
+    display:none;
+  }
+
+  .skillgrid {
+    grid-template-columns:1fr;
+  }
+
+  .section {
+    padding:55px 0;
+  }
+
+  .hero h1 {
+    font-size:42px;
+  }
+
+  .hero h2 {
+    font-size:20px;
+  }
+
+  .stats {
+    grid-template-columns:1fr 1fr;
+    gap:10px;
+  }
+
+  .stat {
+    padding:15px;
+  }
+
+  .stat strong {
+    font-size:23px;
+  }
+
+  .contact {
+    padding:25px;
+  }
 }
+
 </style>
 </head>
 
 <body>
 
+<!-- NAVIGATION -->
+
 <nav class="nav">
   <div class="wrap navin">
-    <a class="brand" href="#home">SUHAIL A N</span></a>
+    <a class="brand" href="#home">SUHAIL A N</a>
+
     <div class="links">
       <a href="#about">About</a>
       <a href="#experience">Experience</a>
@@ -325,75 +540,135 @@ a { color:inherit; text-decoration:none; }
   </div>
 </nav>
 
+<!-- HERO SECTION -->
+
 <header class="hero" id="home">
+
   <div class="wrap hero-grid">
+
+    <!-- LEFT SIDE INTRODUCTION -->
+
     <div>
-      <div class="eyebrow">IT Infrastructure · IT Operations · Data Management</div>
+      <div class="eyebrow">
+        IT Infrastructure · IT Operations · Data Management
+      </div>
+
       <h1>Suhail A. N.</h1>
+
       <h2>IT Infrastructure &amp; Data Management Professional</h2>
+
       <p>
         Bringing 22+ years of experience across IT support,
         infrastructure operations, end-user services and data management,
         including long-term service in Government of Kerala projects
         and earlier GCC experience.
       </p>
+
       <div class="actions">
         <a class="btn primary" href="#contact">Get in touch</a>
-        <a class="btn outline" href="https://linkedin.com/in/suhail-a-n-bababb25" target="_blank" rel="noopener">LinkedIn profile ↗</a>
+
+        <a class="btn outline"
+           href="https://linkedin.com/in/suhail-a-n-bababb25"
+           target="_blank" rel="noopener">
+          LinkedIn profile ↗
+        </a>
       </div>
     </div>
 
-   
-<div class="profile-card">
-  <img class="portrait" src="profile-photo.png" alt="Portrait of Suhail A. N.">
+    <!-- RIGHT SIDE QUICK PROFILE -->
 
-  <h3>Suhail A. N.</h3>
-  <div class="profile-role">IT Infrastructure &amp; IT Operations Professional</div>
+    <div class="profile-card">
 
-  <div class="quick-profile">
-    <p>
-      <strong>Email</strong>
-      <a href="mailto:ansuhailcp@gmail.com">ansuhailcp@gmail.com</a>
-    </p>
+      <img class="portrait"
+           src="profile-photo.png"
+           alt="Portrait of Suhail A. N.">
 
-    <p>
-      <strong>Mobile – India</strong>
-      <a href="tel:+919895194360">+91 98951 94360</a>
-    </p>
+      <h3>Suhail A. N.</h3>
 
-    <p>
-      <strong>Mobile – UAE</strong>
-      <a href="tel:+971507891384">+971 50 789 1384</a>
-    </p>
+      <div class="profile-role">
+        IT Infrastructure &amp; IT Operations Professional
+      </div>
 
-    <p>
-      <strong>Location</strong>
-      Thiruvananthapuram, Kerala, India
-    </p>
+      <div class="quick-profile">
 
-    <p>
-      <strong>LinkedIn</strong>
-      <a href="https://linkedin.com/in/suhail-a-n-bababb25"
-         target="_blank" rel="noopener">View LinkedIn Profile ↗</a>
-    </p>
+        <p>
+          <strong>Email</strong>
+          <a href="mailto:ansuhailcp@gmail.com">
+            ansuhailcp@gmail.com
+          </a>
+        </p>
+
+        <p>
+          <strong>Mobile – India</strong>
+          <a href="tel:+919895194360">
+            +91 98951 94360
+          </a>
+        </p>
+
+        <p>
+          <strong>Mobile – UAE</strong>
+          <a href="tel:+971507891384">
+            +971 50 789 1384
+          </a>
+        </p>
+
+        <p>
+          <strong>Location</strong>
+          Thiruvananthapuram, Kerala, India
+        </p>
+
+        <p>
+          <strong>LinkedIn</strong>
+          <a href="https://linkedin.com/in/suhail-a-n-bababb25"
+             target="_blank" rel="noopener">
+            View LinkedIn Profile ↗
+          </a>
+        </p>
+
+      </div>
+    </div>
+
   </div>
-</div>
+</header>
 
+<!-- EXPERIENCE SUMMARY -->
 
 <div class="wrap">
   <div class="stats">
-    <div class="stat"><strong>22+ Years</strong><span>Professional experience</span></div>
-    <div class="stat"><strong>14+ Years</strong><span>Government Project Experience</span></div>
-    <div class="stat"><strong>L1 / L2</strong><span>Support &amp; Troubleshooting</span></div>
-    <div class="stat"><strong>GCC</strong><span>Previous Saudi Arabia Experience</span></div>
+
+    <div class="stat">
+      <strong>22+ Years</strong>
+      <span>Professional experience</span>
+    </div>
+
+    <div class="stat">
+      <strong>14+ Years</strong>
+      <span>Government Project Experience</span>
+    </div>
+
+    <div class="stat">
+      <strong>L1 / L2</strong>
+      <span>Support &amp; Troubleshooting</span>
+    </div>
+
+    <div class="stat">
+      <strong>GCC</strong>
+      <span>Previous Saudi Arabia Experience</span>
+    </div>
+
   </div>
 </div>
 
+<!-- ABOUT SECTION -->
+
 <section class="section" id="about">
+
   <div class="wrap">
+
     <div class="section-head">
       <div class="kicker">Profile</div>
       <h2>About Me</h2>
+
       <p class="lead">
         IT professional with a broad background spanning technical support,
         desktop and infrastructure operations, Microsoft environments,
@@ -402,6 +677,7 @@ a { color:inherit; text-decoration:none; }
     </div>
 
     <div class="about-grid">
+
       <div>
         <p>
           My experience includes supporting users and devices, maintaining IT
@@ -410,6 +686,7 @@ a { color:inherit; text-decoration:none; }
           systems effectively. I have worked in Government of Kerala projects,
           private-sector IT services and a Saudi Arabia-based technical support environment.
         </p>
+
         <p>
           I value reliable service delivery, practical problem-solving,
           clear communication and dependable follow-through. I am interested
@@ -420,6 +697,7 @@ a { color:inherit; text-decoration:none; }
 
       <div class="panel">
         <h3>Core Strengths</h3>
+
         <div class="chips">
           <span class="chip">End-user Support</span>
           <span class="chip">IT Operations</span>
@@ -432,12 +710,17 @@ a { color:inherit; text-decoration:none; }
           <span class="chip">Vendor Coordination</span>
         </div>
       </div>
+
     </div>
   </div>
 </section>
 
+<!-- PROFESSIONAL EXPERIENCE -->
+
 <section class="section white" id="experience">
+
   <div class="wrap">
+
     <div class="section-head">
       <div class="kicker">Career History</div>
       <h2>Professional Experience</h2>
@@ -449,10 +732,14 @@ a { color:inherit; text-decoration:none; }
         <div class="jobtop">
           <div>
             <h3>M&amp;E, Data Management &amp; IT Expert</h3>
-            <div class="company">Centre for One Health – Kerala · Government of Kerala Project</div>
+            <div class="company">
+              Centre for One Health – Kerala · Government of Kerala Project
+            </div>
           </div>
+
           <div class="date">Apr 2024 – Jun 2026</div>
         </div>
+
         <ul>
           <li>Supported IT operations, devices, user access and technology coordination for the One Health project.</li>
           <li>Contributed to data management, monitoring and evaluation activities, dashboards and reporting workflows.</li>
@@ -464,10 +751,14 @@ a { color:inherit; text-decoration:none; }
         <div class="jobtop">
           <div>
             <h3>Computer Programmer / IT Support Engineer</h3>
-            <div class="company">ATMA – Agriculture Development &amp; Farmers Welfare Department, Kerala · Government Project</div>
+            <div class="company">
+              ATMA – Agriculture Development &amp; Farmers Welfare Department, Kerala · Government Project
+            </div>
           </div>
+
           <div class="date">Jun 2012 – Mar 2024</div>
         </div>
+
         <ul>
           <li>Provided district- and state-level IT support, device management and troubleshooting for staff and project operations.</li>
           <li>Supported meetings, user systems, connectivity, printers and day-to-day IT requirements.</li>
@@ -481,9 +772,13 @@ a { color:inherit; text-decoration:none; }
             <h3>Manager – IT</h3>
             <div class="company">V2 IT Solutions</div>
           </div>
+
           <div class="date">Sep 2011 – May 2012</div>
         </div>
-        <p>Handled IT support and troubleshooting, including POS and KOT printer support.</p>
+
+        <p>
+          Handled IT support and troubleshooting, including POS and KOT printer support.
+        </p>
       </article>
 
       <article class="job">
@@ -492,137 +787,244 @@ a { color:inherit; text-decoration:none; }
             <h3>Assistant Manager – IT</h3>
             <div class="company">IBS Group</div>
           </div>
+
           <div class="date">Sep 2007 – Aug 2011</div>
         </div>
-        <p>Supported IT operations, end-user systems and technical troubleshooting, including POS and KOT printer support.</p>
+
+        <p>
+          Supported IT operations, end-user systems and technical troubleshooting, including POS and KOT printer support.
+        </p>
       </article>
 
       <article class="job">
         <div class="jobtop">
           <div>
             <h3>Computer Hardware Technician</h3>
-            <div class="company">KAF NET · Al Qurayat, Saudi Arabia</div>
+            <div class="company">
+              KAF NET · Al Qurayat, Saudi Arabia
+            </div>
           </div>
+
           <div class="date">May 2006 – Aug 2007</div>
         </div>
-        <p>Provided computer hardware and technical support in a GCC work environment.</p>
+
+        <p>
+          Provided computer hardware and technical support in a GCC work environment.
+        </p>
       </article>
 
       <article class="job">
         <div class="jobtop">
           <div>
             <h3>Computer Hardware Technician</h3>
-            <div class="company">Micro Point Computers · Thiruvananthapuram, India</div>
+            <div class="company">
+              Micro Point Computers · Thiruvananthapuram, India
+            </div>
           </div>
+
           <div class="date">Mar 2004 – Mar 2006</div>
         </div>
-        <p>Performed computer hardware servicing, maintenance and troubleshooting.</p>
+
+        <p>
+          Performed computer hardware servicing, maintenance and troubleshooting.
+        </p>
       </article>
 
     </div>
   </div>
 </section>
 
+<!-- SKILLS -->
+
 <section class="section" id="skills">
+
   <div class="wrap">
+
     <div class="section-head">
       <div class="kicker">Technical Capabilities</div>
       <h2>Skills &amp; Technologies</h2>
     </div>
 
     <div class="skillgrid">
+
       <div class="skill">
         <h3>Microsoft &amp; Windows</h3>
-        <p>Windows 10/11, Windows Server, Microsoft 365, Teams, OneDrive, SharePoint, Exchange Online user support.</p>
+        <p>
+          Windows 10/11, Windows Server, Microsoft 365, Teams, OneDrive,
+          SharePoint, Exchange Online user support.
+        </p>
       </div>
+
       <div class="skill">
         <h3>Identity &amp; Devices</h3>
-        <p>Active Directory, Entra ID, Intune enrollment and basic management, MFA setup and troubleshooting.</p>
+        <p>
+          Active Directory, Entra ID, Intune enrollment and basic management,
+          MFA setup and troubleshooting.
+        </p>
       </div>
+
       <div class="skill">
         <h3>IT Support &amp; Service</h3>
-        <p>L1/L2 troubleshooting, desktop support, remote support, onboarding/offboarding, incident follow-up and escalation.</p>
+        <p>
+          L1/L2 troubleshooting, desktop support, remote support,
+          onboarding/offboarding, incident follow-up and escalation.
+        </p>
       </div>
+
       <div class="skill">
         <h3>Networking</h3>
-        <p>LAN/WAN, TCP/IP, DNS, DHCP, Wi-Fi, VPN, VLAN, connectivity and printer troubleshooting.</p>
+        <p>
+          LAN/WAN, TCP/IP, DNS, DHCP, Wi-Fi, VPN, VLAN,
+          connectivity and printer troubleshooting.
+        </p>
       </div>
+
       <div class="skill">
         <h3>Infrastructure &amp; Assets</h3>
-        <p>Hardware, printers, scanners, inventory and asset tracking, backup monitoring, VMware Windows VM installation.</p>
+        <p>
+          Hardware, printers, scanners, inventory and asset tracking,
+          backup monitoring, VMware Windows VM installation.
+        </p>
       </div>
+
       <div class="skill">
         <h3>Data &amp; Coordination</h3>
-        <p>Data management, monitoring and evaluation, reporting, Power BI exposure, meetings and vendor coordination.</p>
+        <p>
+          Data management, monitoring and evaluation, reporting,
+          Power BI exposure, meetings and vendor coordination.
+        </p>
       </div>
+
     </div>
   </div>
 </section>
 
+<!-- EDUCATION AND TRAINING -->
+
 <section class="section white">
+
   <div class="wrap">
+
     <div class="section-head">
       <div class="kicker">Education &amp; Learning</div>
       <h2>Education and Training</h2>
     </div>
 
     <div class="edu">
+
       <div class="panel">
         <h3>Bachelor of Computer Applications (BCA)</h3>
-        <p>Manonmaniam Sundaranar University, Tirunelveli · 2011</p>
+        <p>
+          Manonmaniam Sundaranar University, Tirunelveli · 2011
+        </p>
       </div>
+
       <div class="panel">
         <h3>Master Programme of Computer Application (MCA)</h3>
-        <p>Institute of Basic &amp; Vocational Education, Bengaluru · 2014</p>
+        <p>
+          Institute of Basic &amp; Vocational Education, Bengaluru · 2014
+        </p>
       </div>
+
       <div class="panel">
         <h3>Professional Training</h3>
-        <p>Computer Hardware &amp; Networking · Advanced Software Testing – Manual &amp; Automation</p>
+        <p>
+          Computer Hardware &amp; Networking · Advanced Software Testing – Manual &amp; Automation
+        </p>
       </div>
+
       <div class="panel">
         <h3>Technology Workshops</h3>
-        <p>Data Analytics · Microsoft Power BI Workshop · Microsoft 365 / Intune training · NoviTech 30-day Data Analytics Masterclass</p>
+        <p>
+          Data Analytics · Microsoft Power BI Workshop · Microsoft 365 / Intune training · NoviTech 30-day Data Analytics Masterclass
+        </p>
       </div>
+
     </div>
 
     <div class="panel" style="margin-top:16px">
       <h3>Languages</h3>
-      <p>Malayalam · English · Hindi · Tamil · Arabic (working knowledge)</p>
+      <p>
+        Malayalam · English · Hindi · Tamil · Arabic (working knowledge)
+      </p>
     </div>
+
   </div>
 </section>
 
+<!-- CONTACT -->
+
 <section class="section" id="contact">
+
   <div class="wrap">
+
     <div class="contact">
+
       <div>
         <div class="eyebrow">Let's Connect</div>
+
         <h2>Open to IT Opportunities</h2>
-        <p>Interested in IT Support, Desktop Support, Service Desk, IT Operations and Infrastructure roles.</p>
+
+        <p>
+          Interested in IT Support, Desktop Support, Service Desk,
+          IT Operations and Infrastructure roles.
+        </p>
+
         <p style="margin-top:12px">
-          <a href="mailto:ansuhailcp@gmail.com">ansuhailcp@gmail.com</a>
+          <a href="mailto:ansuhailcp@gmail.com">
+            ansuhailcp@gmail.com
+          </a>
           ·
-          <a href="https://linkedin.com/in/suhail-a-n-bababb25" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://linkedin.com/in/suhail-a-n-bababb25"
+             target="_blank" rel="noopener">
+            LinkedIn
+          </a>
         </p>
       </div>
 
       <div class="contact-actions">
-        <a class="btn primary" href="mailto:ansuhailcp@gmail.com">Email Me</a>
-        <a class="btn primary" href="https://wa.me/919895194360" target="_blank" rel="noopener">WhatsApp India</a>
-        <a class="btn outline" href="https://wa.me/971507891384" target="_blank" rel="noopener">WhatsApp UAE</a>
+
+        <a class="btn primary"
+           href="mailto:ansuhailcp@gmail.com">
+          Email Me
+        </a>
+
+        <a class="btn primary"
+           href="https://wa.me/919895194360"
+           target="_blank" rel="noopener">
+          WhatsApp India
+        </a>
+
+        <a class="btn outline"
+           href="https://wa.me/971507891384"
+           target="_blank" rel="noopener">
+          WhatsApp UAE
+        </a>
+
       </div>
     </div>
   </div>
 </section>
 
+<!-- FOOTER -->
+
 <footer class="footer">
+
   <div class="wrap footerin">
-    <span>© <span id="year"></span> Suhail A. N. · Personal Portfolio</span>
+
+    <span>
+      © <span id="year"></span> Suhail A. N. · Personal Portfolio
+    </span>
+
     <div>
       <a href="mailto:ansuhailcp@gmail.com">Email</a>
       ·
-      <a href="https://linkedin.com/in/suhail-a-n-bababb25" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://linkedin.com/in/suhail-a-n-bababb25"
+         target="_blank" rel="noopener">
+        LinkedIn
+      </a>
     </div>
+
   </div>
 </footer>
 
